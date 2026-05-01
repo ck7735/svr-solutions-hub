@@ -1,11 +1,13 @@
 {
-  "name": "tanstack_start_ts",
+  "name": "svr-solutions-hub",
   "private": true,
   "sideEffects": false,
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "vite build --outDir dist/client",
+    "build:server": "vite build --outDir dist/server --ssr",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
